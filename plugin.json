@@ -1,0 +1,17 @@
+{
+  "name": "api-background-jobs-queues",
+  "displayName": "Reliable Background Job Queues, Dead-Letter Queues, and Workers (Hàng đợi Background Jobs Tin cậy, Dead-Letter Queues và Workers)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/api-background-jobs-queues",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Reliable Background Job Queues, Dead-Letter Queues, and Workers | Hàng đợi Background Jobs Tin cậy, Dead-Letter Queues và Workers - Thiết kế hàng đợi tác vụ bất đồng bộ chịu lỗi",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply api-background-jobs-queues (Hàng đợi Background Jobs Tin cậy, Dead-Letter Queues và Workers) to my current task",
+    "Validate inputs and checklist for api-background-jobs-queues"
+  ]
+}
